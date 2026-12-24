@@ -30,7 +30,7 @@ I work between computing and the social sciences. I'm a **Machine Learning Engin
   </tr>
 </table>
 
-### Languages
+### We can chat in
 
 <img src="img/lang-pt.svg" height="14" alt="">&nbsp;Português &nbsp;·&nbsp; <img src="img/lang-en.svg" height="14" alt="">&nbsp;English &nbsp;·&nbsp; <img src="img/lang-fr.svg" height="14" alt="">&nbsp;Français &nbsp;·&nbsp; <img src="img/lang-ru.svg" height="14" alt="">&nbsp;Русский
 
