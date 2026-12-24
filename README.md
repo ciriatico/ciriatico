@@ -2,8 +2,6 @@
 
 I work between computing and the social sciences. I'm a **Machine Learning Engineer II** with a background in **Political Science** (2020) and **Computer Science** (2025), both at the University of Brasília (UnB).
 
-**Polyglot:** <img src="img/lang-pt.svg" height="14" alt="">&nbsp;Português &nbsp;·&nbsp; <img src="img/lang-en.svg" height="14" alt="">&nbsp;English &nbsp;·&nbsp; <img src="img/lang-fr.svg" height="14" alt="">&nbsp;Français &nbsp;·&nbsp; <img src="img/lang-ru.svg" height="14" alt="">&nbsp;Русский
-
 ### What I'm curious about
 
 - **Language and machines:** large language models and natural language processing
@@ -32,6 +30,10 @@ I work between computing and the social sciences. I'm a **Machine Learning Engin
   </tr>
 </table>
 
+### Languages
+
+<img src="img/lang-pt.svg" height="14" alt="">&nbsp;Português &nbsp;·&nbsp; <img src="img/lang-en.svg" height="14" alt="">&nbsp;English &nbsp;·&nbsp; <img src="img/lang-fr.svg" height="14" alt="">&nbsp;Français &nbsp;·&nbsp; <img src="img/lang-ru.svg" height="14" alt="">&nbsp;Русский
+
 ### Say hi
 
-In any of the four languages above: [LinkedIn](https://www.linkedin.com/in/ciriatico/) · [Google Scholar](https://scholar.google.com/citations?user=dUNFiT0AAAAJ)
+[LinkedIn](https://www.linkedin.com/in/ciriatico/) · [Google Scholar](https://scholar.google.com/citations?user=dUNFiT0AAAAJ)
