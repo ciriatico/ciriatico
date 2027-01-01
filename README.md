@@ -36,4 +36,4 @@ I work between computing and the social sciences. I'm a **Machine Learning Engin
 
 ### Say hi
 
-[ciriatico.page](https://ciriatico.page) · [LinkedIn](https://www.linkedin.com/in/ciriatico/) · [Google Scholar](https://scholar.google.com/citations?user=dUNFiT0AAAAJ)
+[LinkedIn](https://www.linkedin.com/in/ciriatico/) · [Google Scholar](https://scholar.google.com/citations?user=dUNFiT0AAAAJ) · [ciriatico.page](https://ciriatico.page)
